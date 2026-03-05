@@ -1,0 +1,9 @@
+git --version
+git config --global user.name 'Saniel'
+git config --global user.email 's-sainoding@pty.yuden.co.jp'
+git init
+git  config --global init.defaultBranch main
+git status
+git add readme.md
+git add ./
+git commit -m add 'Add readme.md file'
